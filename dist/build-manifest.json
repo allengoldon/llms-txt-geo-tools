@@ -1,0 +1,27 @@
+{
+  "name": "DevPulse GEO Tools",
+  "base_url": "https://allengoldon.github.io/llms-txt-geo-tools",
+  "built_at": "2026-12-08T03:44:46.545952+00:00",
+  "page_count": 8,
+  "file_count": 18,
+  "files": {
+    ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "404.html": "191288e672a500a841900cac0c95acf7e7256e147ecb906008a7a752b41da5d7",
+    "_headers": "083bce74a7e85b874e023e6254fae8093817d6575c1ccdca056c1a6006c309a5",
+    "about/index.html": "614a0e5bc6170d2a5280ebc01098c33e80806835c0f6ddcfbf8ca3a0bdfa1e51",
+    "assets/app.js": "babd0244f4841f53a41002f294d21e96aa7025f779eab133863884948ab46b7b",
+    "assets/geo-core.js": "2d1c16437706b98274667577120938d867eb4e080b1b308e0dfca92a1411f0f5",
+    "assets/icon.svg": "1f1e9a6730525dae49ab0930074fbb9c39f4caf6b0ed963079b16f2f2c750152",
+    "assets/styles.css": "34a6caa1df1f0eebe89e67e191607dfe860143e677cdacc8cd3ae9daf4ea2c15",
+    "contact/index.html": "f6b490731f1bb871bf04e2026322d935e58bf65ebe1a642c57e3a0086db5bacb",
+    "index.html": "71ab37bc4c9b3eb244af2061eadb7c644e97c55d73e67225004488c33f6631f2",
+    "llms.txt": "493ac93d6d7b4d1df0b15a5da2a83a26e852746be0a27c8817a92242c2d55f9c",
+    "manifest.webmanifest": "3ba165979e8a06ae4ab93161aab70339d370e5a28e65fa7754317c045ef4c15d",
+    "privacy/index.html": "50449f6ba3a12404d28ea69a8ef3fd07b5e033578f6c753c9abb2d2ee41e5bdb",
+    "robots.txt": "d6dc95c650b894935ae4f2d0de982a8cf70b0b2de0447f33315cc0914d98c58e",
+    "sitemap.xml": "4def71bec8efa3ad7e2a556acc4728ef97979456c3a098985bc0baa9503dbae0",
+    "tools/ai-robots-txt-builder/index.html": "6d2a316c6112bc8ba916db93b58ba49fe91450f4ac762bd89d97a9f55e2b5d35",
+    "tools/llms-txt-generator/index.html": "95df842c70b4eb806357fc9e5fde207a725089094fe8f807f1d6928d89b05dbe",
+    "tools/schema-jsonld-generator/index.html": "e0ecbe561efef5c409757ef52c16633efcad52508161eca8bc7034444cc12bcc"
+  }
+}

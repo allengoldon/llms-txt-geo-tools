@@ -1,0 +1,16 @@
+{
+  "name": "DevPulse GEO Tools",
+  "short_name": "GEO Tools",
+  "description": "Zero-Upload llms.txt, AI Crawler robots.txt & Schema.org JSON-LD Suite",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

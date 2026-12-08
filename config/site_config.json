@@ -1,0 +1,107 @@
+{
+  "site": {
+    "name": "DevPulse GEO Tools",
+    "short_name": "GEO Tools",
+    "tagline": "Zero-Upload llms.txt, AI Crawler robots.txt & Schema.org JSON-LD Suite",
+    "base_url": "https://allengoldon.github.io/llms-txt-geo-tools",
+    "repo_url": "https://github.com/allengoldon/llms-txt-geo-tools",
+    "author": "DevPulse Labs",
+    "csp": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; manifest-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'self'"
+  },
+  "tools": [
+    {
+      "slug": "llms-txt-generator",
+      "tab_id": "llms",
+      "badge": "llmstxt.org Spec",
+      "title": "llms.txt & llms-full.txt Generator + Soft-404 Validator",
+      "short_title": "llms.txt Studio",
+      "seo_title": "Free llms.txt & llms-full.txt Generator and Soft-404 Validator (Zero Upload)",
+      "description": "Generate spec-compliant llms.txt and llms-full.txt Markdown files per llmstxt.org, detect HTML Soft-404 SPA fallback traps, and estimate LLM token budgets locally in your browser.",
+      "summary": "Build llmstxt.org-compliant llms.txt and llms-full.txt manifests with H1/blockquote/H2 link sections, validate Markdown grammar, and catch SPA HTML Soft-404 traps before AI crawlers hit your domain.",
+      "keywords": "llms.txt generator, llms-full.txt builder, llmstxt.org validator, soft-404 detector, GEO AI SEO"
+    },
+    {
+      "slug": "ai-robots-txt-builder",
+      "tab_id": "robots",
+      "badge": "14 AI Bots",
+      "title": "14 AI Crawlers robots.txt Policy Builder & Diff Comparator",
+      "short_title": "AI robots.txt",
+      "seo_title": "AI Crawler robots.txt Generator & Diff Comparator (OAI-SearchBot, ClaudeBot, PerplexityBot)",
+      "description": "Configure granular Allow/Disallow policies across 14 major AI search, user-fetch, and training bots (OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, GPTBot, Google-Extended) with live before/after diff.",
+      "summary": "Separate AI search visibility from bulk model training. Configure 14 AI crawlers in one click, compare against your current robots.txt line by line, and detect wildcard override conflicts.",
+      "keywords": "robots.txt AI bots, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, GPTBot, Google-Extended"
+    },
+    {
+      "slug": "schema-jsonld-generator",
+      "tab_id": "schema",
+      "badge": "Schema.org JSON-LD",
+      "title": "Schema.org JSON-LD Generator & Validator (Software, FAQPage, Organization)",
+      "short_title": "Schema JSON-LD",
+      "seo_title": "Free Schema.org JSON-LD Generator & Validator (SoftwareApplication, FAQPage, Organization)",
+      "description": "Build and validate Schema.org JSON-LD structured data for SoftwareApplication, FAQPage, and Organization (single or @graph bundle) to boost AI answer engine citations without server uploads.",
+      "summary": "Author and validate clean Schema.org JSON-LD snippets (SoftwareApplication, FAQPage, Organization, or combined @graph) with 0-100 readiness scoring and ready-to-embed script tags.",
+      "keywords": "Schema.org JSON-LD generator, SoftwareApplication schema, FAQPage JSON-LD validator, Organization schema, GEO structured data"
+    }
+  ],
+  "monetization_ctas": [
+    {
+      "id": "ai-geo-audit-agency-kit",
+      "badge": "Gumroad Kit · $29 / $59",
+      "title": "AI Search GEO/SEO Agency Delivery Kit",
+      "description": "Client-ready AI Search Readiness audit templates, 14-bot robots.txt SOPs, llms.txt implementation checklists, and executive scorecard deliverables for SEO consultants & agencies.",
+      "cta_label": "Get Agency Delivery Kit ($29/$59) →",
+      "url": "https://havsoul.gumroad.com/l/ai-geo-audit-agency-kit",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "ai-site-seo-llms-audit-mcp",
+      "badge": "Apify MCP · Free Tier + PPE",
+      "title": "AI Site Readiness (llms.txt) & SEO Auditor MCP",
+      "description": "Automated batch auditor for Claude Desktop, Cursor, and CI pipelines: fetches live /llms.txt, checks 14 AI crawler policies in /robots.txt, validates JSON-LD, XML sitemaps, and TLS security headers.",
+      "cta_label": "Run Live MCP on Apify →",
+      "url": "https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp",
+      "rel": "sponsored noopener noreferrer"
+    },
+    {
+      "id": "web-table-docs-clipper-pro",
+      "badge": "Chrome Extension · $19 / $49",
+      "title": "Web Table & Docs Clipper Pro",
+      "description": "100% offline Chrome MV3 clipper (connect-src 'none') converting competitor docs, pricing tables (colspan/rowspan), and reference pages into clean LLM-ready Markdown, JSON, and UTF-8 CSV.",
+      "cta_label": "Get Clipper Pro ($19/$49) →",
+      "url": "https://havsoul.gumroad.com/l/web-table-docs-clipper-pro",
+      "rel": "sponsored noopener noreferrer"
+    }
+  ],
+  "sister_sites": [
+    {
+      "id": "devpulse-tools",
+      "name": "DevPulse Tools",
+      "url": "https://allengoldon.github.io/devpulse-tools/",
+      "summary": "In-browser margin/VAT calculators, CSV/TSV/JSON/Markdown converters, local CSV auditor, and Cron/Regex lab."
+    },
+    {
+      "id": "zeroupload-micro-tools",
+      "name": "ZeroUpload Micro-Tools Hub",
+      "url": "https://allengoldon.github.io/zeroupload-micro-tools/",
+      "summary": "6 privacy-first suites: JSON/CSV/Diff, Cron simulator, Regex extractor, Image/EXIF stripper, pure-JS PDF toolkit, and Units/JWT."
+    },
+    {
+      "id": "marginledger-tools",
+      "name": "MarginLedger Tools",
+      "url": "https://allengoldon.github.io/marginledger-tools/",
+      "summary": "EN/JP/DE/ES cross-border landed cost, import VAT/duty, dimensional weight/CBM, FBA margin & break-even ROAS suite."
+    },
+    {
+      "id": "jp-de-freelance-tools",
+      "name": "JP & DE Freelance Tax & Invoice Tools",
+      "url": "https://allengoldon.github.io/jp-de-freelance-tools/",
+      "summary": "Client-side Japanese Qualified Invoice (T-number, 10%/8%) and German §19 UStG / MwSt / IBAN / XRechnung compliance utilities."
+    },
+    {
+      "id": "devpulse-privacy-pages",
+      "name": "DevPulse Extension Privacy Hub",
+      "url": "https://allengoldon.github.io/devpulse-privacy-pages/",
+      "summary": "Zero-telemetry privacy policy hub (connect-src 'none') documenting DevPulse Labs local-first browser extensions."
+    }
+  ]
+}

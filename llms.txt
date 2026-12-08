@@ -1,0 +1,15 @@
+# DevPulse GEO Tools
+
+> Zero-Upload llms.txt, AI Crawler robots.txt & Schema.org JSON-LD Suite. 100% browser-side execution with strict default-src 'none'; connect-src 'none' CSP.
+
+## Interactive Tools
+
+- [llms.txt & llms-full.txt Generator + Soft-404 Validator](https://allengoldon.github.io/llms-txt-geo-tools/tools/llms-txt-generator/): Build llmstxt.org Markdown manifests and detect HTML SPA Soft-404 fallbacks.
+- [14 AI Crawlers robots.txt Builder & Diff](https://allengoldon.github.io/llms-txt-geo-tools/tools/ai-robots-txt-builder/): Configure OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, GPTBot, Google-Extended and 8 other AI bots with live diff.
+- [Schema.org JSON-LD Generator & Validator](https://allengoldon.github.io/llms-txt-geo-tools/tools/schema-jsonld-generator/): Author and validate SoftwareApplication, FAQPage, and Organization JSON-LD.
+
+## Automation & Documentation
+
+- [GEO Methodology Guide](https://allengoldon.github.io/llms-txt-geo-tools/about/): Technical guide to AI search readiness.
+- [Zero-Upload Privacy & CSP](https://allengoldon.github.io/llms-txt-geo-tools/privacy/): Browser-enforced connect-src 'none' details.
+- [AI Site Readiness Auditor MCP](https://apify.com/devpulse_labs/ai-site-seo-llms-audit-mcp): Automated batch auditing via Apify MCP.
